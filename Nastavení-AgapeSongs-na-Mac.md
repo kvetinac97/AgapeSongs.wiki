@@ -7,10 +7,9 @@ Návod na používání (v angličtině) naleznete opět na stránkách [OpenSon
 
 **POZOR! Při instalaci zvolte jako domovský adresář OpenSongu /Users/vašejméno/Documents/AgapeSongs-master**
 
-![Instalace](https://github.com/kvetinac97/AgapeSongs/blob/3849a222f1958757e99e338598cd1bac46b0c789/Wiki/install1.png)
-
 Pokud byste náhodou na toto zapomněli, můžete to změnit následovně v Nastavení (viz obrázky)
 
+![Instalace](https://github.com/kvetinac97/AgapeSongs/blob/3849a222f1958757e99e338598cd1bac46b0c789/Wiki/install1.png)
 ![Instalace](https://github.com/kvetinac97/AgapeSongs/blob/3849a222f1958757e99e338598cd1bac46b0c789/Wiki/install2.png)
 ![Instalace](https://github.com/kvetinac97/AgapeSongs/blob/3849a222f1958757e99e338598cd1bac46b0c789/Wiki/install3.png)
 
