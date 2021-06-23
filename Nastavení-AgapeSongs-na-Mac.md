@@ -7,12 +7,12 @@ Návod na používání (v angličtině) naleznete opět na stránkách [OpenSon
 
 **POZOR! Při instalaci zvolte jako domovský adresář OpenSongu /Users/vašejméno/Documents/AgapeSongs-master**
 
-[[obrázek 1]]
+![Instalace](https://github.com/kvetinac97/AgapeSongs/blob/3849a222f1958757e99e338598cd1bac46b0c789/Wiki/install1.png)
 
 Pokud byste náhodou na toto zapomněli, můžete to změnit následovně v Nastavení (viz obrázky)
 
-[[obrázek 2]]
-[[obrázek 3]]
+![Instalace](https://github.com/kvetinac97/AgapeSongs/blob/3849a222f1958757e99e338598cd1bac46b0c789/Wiki/install2.png)
+![Instalace](https://github.com/kvetinac97/AgapeSongs/blob/3849a222f1958757e99e338598cd1bac46b0c789/Wiki/install3.png)
 
 <hr>
 
@@ -24,11 +24,11 @@ Posledním krokem je zprovoznění aplikace samotné. Stáhněte si aplikaci [z 
 
 Pokud se nyní pokusíte aplikaci otevřít, dostanete následující chybovou hlášku:
 
-[[obrázek 4]]
+![Instalace](https://github.com/kvetinac97/AgapeSongs/blob/3849a222f1958757e99e338598cd1bac46b0c789/Wiki/install4.png)
 
 Potvrďte tedy (OK). Nyní na aplikaci klikněte pravým tlačítkem a zvolte Otevřít. Následně se vám již aplikace otevře (případně požádá o přístup ke složce Dokumenty, ten ji udělte).
 
-[[obrázek 5]]
+![Instalace](https://github.com/kvetinac97/AgapeSongs/blob/3849a222f1958757e99e338598cd1bac46b0c789/Wiki/install5.png)
 
 Tímto je aplikace zprovozněna. Šipkami nahoru a dolů se posouváte v seznamu, posuvníkem dole u textu zvětšujete/zmenšujete písmo. Kulatou šipkou znovu načtete playlist a písničky ze složek (pokud jste je upravili v aplikaci OpenSong). Přidání/odebrání z playlistu provedete buď v aplikaci OpenSong, nebo v AgapeSongs pomocí pravého kliku tlačítkem na položku v seznamu.
 
@@ -38,4 +38,4 @@ Hledání provedete tak, že začnete psát hledaný text, případně klávesou
 
 Aplikace vypadá takto:
 
-[[obrázek 6]]
+![Instalace](https://github.com/kvetinac97/AgapeSongs/blob/3849a222f1958757e99e338598cd1bac46b0c789/Wiki/install6.png)
