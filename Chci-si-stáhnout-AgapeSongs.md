@@ -1,4 +1,3 @@
-# Chci si stáhnout AgapeSongs
  1. Stáhnout si z Google Play Aplikaci [MGit](https://play.google.com/store/apps/details?id=com.manichord.mgit&hl=en&gl=US)<br>
  2. Stáhnout si z Google Play Aplikaci [OpenSongApp](https://play.google.com/store/apps/details?id=com.garethevans.church.opensongtablet&hl=en&gl=US)<br>
  3. Spustit MGit, a kliknout na tlačítko "+"<br>
