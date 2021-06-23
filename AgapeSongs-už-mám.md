@@ -1,5 +1,3 @@
-# AgapeSongs už mám
-
 Pokud jste si již AC Agape písničky nainstalovali, stačí:</b><br>
  1. Rozjet aplikaci "MGit"<br>
  2. Kliknout na "OpenSong"<br>
