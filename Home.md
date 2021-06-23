@@ -8,4 +8,4 @@ Nastavení AgapeSongs na Mac
 
 Nastavení AgapeSongs na iOS
 
-Nastavení AgapeSongs na Windows
+[Nastavení AgapeSongs na Windows](https://github.com/kvetinac97/AgapeSongs/wiki/AgapeSongs-na-Windows)
